@@ -24,8 +24,6 @@ brew "git"
 brew "git-lfs"
 # Graph visualization software from AT&T and Bell Labs
 brew "graphviz"
-# Persistent key-value database, with built-in net interface
-brew "redis", restart_service: :changed
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Cross-shell prompt for astronauts
